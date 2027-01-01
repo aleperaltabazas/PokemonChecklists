@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<link rel="icon" type="image/png" href="images/pkmnChecklist.png">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+	<meta name="description" content="After entering the Hall of Fame in the Sacred Gold &amp; Storm Silver ROM hack, there are plenty of post game activities to engage in.  Keep track of your post game adventures with our checklists!">
+	<title>Sacred Gold &amp; Storm Silver Post Game Checklist</title>
+
+	<!-- jQuery -->
+	<script src="https://code.jquery.com/jquery-3.6.0.min.js"
+		integrity="sha256-/xUj+3OJU5yExlq6GSYGSHk7tPXikynS7ogEvDej/m4=" crossorigin="anonymous"></script>
+	<link rel="stylesheet" href="https://code.jquery.com/ui/1.12.1/themes/base/jquery-ui.css" />
+	<script src="https://ajax.googleapis.com/ajax/libs/jqueryui/1.12.1/jquery-ui.min.js"></script>
+	
+	<!-- Bootstrap -->
+	<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.0/dist/css/bootstrap.min.css"
+		integrity="sha384-B0vP5xmATw1+K9KRQjQERJvTumQW0nPEzvF6L/Z6nronJ3oUOFUFpCjEUQouq2+l" crossorigin="anonymous">
+	<script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.0/dist/js/bootstrap.bundle.min.js"
+		integrity="sha384-Piv4xVNRyMGpqkS2by6br4gNJ7DXjqk09RmUpJ8jgGtD7zP9yug3goQfGII0yAns"
+		crossorigin="anonymous"></script>
+
+	<!-- Custom -->
+	<script src="js/build_menu.js"></script>
+	<script src="js/postgame_checklist2.js"></script>
+
+	<!-- Stylesheets -->
+	<link id="dark-theme-style" rel="stylesheet" />
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css"
+		integrity="sha512-iBBXm8fW90+nuLcSKlbmrPcLa0OT92xO1BIsZ+ywDWZCvqsWgccV3gFoRBv0z+8dLJgyAHIhR35VZc2oM/gI1w=="
+		crossorigin="anonymous" />
+	<link rel="stylesheet" href="css/fonts.css">
+	<link rel="stylesheet" href="css/site.css">
+	<link rel="stylesheet" href="css/postgame_checklist.css">
+	<link rel="stylesheet" href="css/print.css">
+
+	<script>
+		$(function()
+		{
+			BuildMenu();
+			Render("sgss","data/sgss_postgame_checklist.json", "sgsspost");
+			
+			$(".postgame_chkLabel[title]" ).tooltip({});
+			
+			$(".postgame_chk").on('click', function(e) {
+				chk_onClick(e, "sgsspost");
+			});
+			
+			LoadCollapseState("sgss");
+
+			ChangeSpanToImages("hgss");
+		});		
+	</script>
+
+
+
+<style>
+	label {
+		font-weight: 700;
+	}
+</style>
+</head>
+<body>
+
+	<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+		<div class="container">
+			<div>
+				<img class="w-12" src="images/pkmnChecklist.png" alt="Pokemon Checklist Logo" />
+				<a class="navbar-brand" href="../../index.html">Pokemon Checklists</a>
+			</div>
+			<button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#pkmnNav" aria-expanded="false" aria-controls="pkmnNav">
+				<span class="navbar-toggler-icon"></span>
+			</button>
+	
+			<div class="collapse navbar-collapse" id="pkmnNav">
+				
+				<style>
+					.github-corner:hover .octo-arm {
+						animation: octocat-wave 560ms ease-in-out
+					}
+	
+					@keyframes octocat-wave {
+						0%, 100% { transform: rotate(0) }
+						20%, 60% { transform: rotate(-25deg) }
+						40%, 80% { transform: rotate(10deg) }
+					}
+	
+					@media (max-width:500px) {
+						.github-corner:hover .octo-arm {
+							animation: none
+						}
+	
+						.github-corner .octo-arm {
+							animation: octocat-wave 560ms ease-in-out
+						}
+					}
+				</style>
+			</div>
+		</div>
+		<div>
+			<style>	.spacer { height: 10px; width: 70px; display:inline-block; } </style>
+			<button href="javascript:void()" class="btn btn-outline-info" id="theme-toggler" onclick="toggleTheme()"></button>
+			<div class="spacer"></div>
+		</div>
+	</nav>
+	
+	<div class="postgame container-fluid">
+
+		<div id="row1" class="row">
+			<div class="pageTitle col-sm-12 col-12">
+				Pokemon Sacred Gold &amp; Storm Silver - Post Game Checklist
+			</div>
+			<div class="credit col-sm-12 col-12">Based on the original HG &amp; SS checklist by <a target="_blank" href="http://technophonix.tumblr.com/">technophonix</a> / <a target="_blank" href="https://github.com/PhilMurwin/PokemonChecklists">PkmnPostGame</a>, adapted to the Sacred Gold &amp; Storm Silver documentation.<br/>Upgrades and Activities are carried over from the original list; the mod docs do not cover them.</div>
+		</div>
+
+		<div id="row2" class="row row-header justify-content-center">
+			<div class="col-6 col-md-2">
+				<span class="teamLogo-header hgssHooh" alt="Ho-oh" ></span>
+			</div>
+			<div class="col-6 col-md-2 order-md-12">
+				<span class="teamLogo-header hgssLugia" alt="Lugia" ></span>
+			</div>
+			<div class="col-12 col-md-6 order-md-6">
+				<div class="badge-header">
+					<span class="badge-sm hgssZephyrBadge" alt="Zephyr Badge" ></span>
+					<span class="badge-sm hgssHiveBadge" alt="Hive Badge" ></span>
+					<span class="badge-sm hgssPlainBadge" alt="Plain Badge" ></span>
+					<span class="badge-sm hgssFogBadge" alt="Fog Badge" ></span>
+					<span class="badge-sm hgssStormBadge" alt="Storm Badge" ></span>
+					<span class="badge-sm hgssMineralBadge" alt="Mineral Badge" ></span>
+					<span class="badge-sm hgssGlacierBadge" alt="Glacier Badge" ></span>
+					<span class="badge-sm hgssRisingBadge" alt="Rising Badge" ></span>
+				</div>
+			</div>
+		</div>
+
+		<div class="row justify-content-center">
+			<div class="col-10">
+				<p>Sections can be expanded or collapsed by clicking the section title next to the chevron ( <i class="fas fa-chevron-down p-1 pr-2"></i> ).</p>
+			</div>
+		</div>
+
+		<div id="row3" class="row justify-content-center">
+			<div id="col1" class="col-10">
+
+				<div class="card pkmn-panel catchemall">
+					<div class="card-header p-0">
+						<button class="btn btn-sm btn-block d-flex card-collapse" data-toggle="collapse" href="#catchemall">
+							<i class="fas fa-chevron-down p-1 pr-2"></i>
+							<h5 class="d-inline self-align-start">Gotta Catch 'Em All</h5>
+						</button>
+					</div>
+					<div id="catchemall" class="card-body collapse">
+						<div class="row">
+							<div class="col-sm-6">
+								<div id="panel3-1" class="panel-body"></div>
+							</div>
+							<div class="col-sm-6">
+								<div id="panel3-2" class="panel-body"></div>
+							</div>
+						</div>
+					</div>
+				</div>
+
+				<div class="card pkmn-panel legendary">
+					<div class="card-header p-0">
+						<button class="btn btn-sm btn-block d-flex card-collapse" data-toggle="collapse" href="#legendary">
+							<i class="fas fa-chevron-down p-1 pr-2"></i>
+							<h5 class="d-inline self-align-start">Legendary</h5>
+						</button>
+					</div>
+					<div id="legendary" class="card-body collapse">
+						<div class="row">
+							<div class="col-sm-12">
+								<div id="panel3-3" class="panel-body"></div>
+							</div>
+						</div>
+					</div>
+				</div>
+
+				<div class="card pkmn-panel battle">
+					<div class="card-header p-0">
+						<button class="btn btn-sm btn-block d-flex card-collapse" data-toggle="collapse" href="#battle">
+							<i class="fas fa-chevron-down p-1 pr-2"></i>
+							<h5 class="d-inline self-align-start">Battle</h5>
+						</button>
+					</div>
+					<div id="battle" class="card-body collapse">
+						<div class="row">
+							<div class="col-sm-6">
+								<div id="panel3-13" class="panel-body"></div>
+							</div>
+							<div class="col-sm-6">
+								<div id="panel3-14" class="panel-body"></div>
+							</div>
+						</div>
+					</div>
+				</div>
+
+				<div class="card pkmn-panel upgrades">
+					<div class="card-header p-0">
+						<button class="btn btn-sm btn-block d-flex card-collapse" data-toggle="collapse" href="#upgrades">
+							<i class="fas fa-chevron-down p-1 pr-2"></i>
+							<h5 class="d-inline self-align-start">Upgrades</h5>
+						</button>
+					</div>
+					<div id="upgrades" class="card-body collapse">
+						<div class="row">
+							<div class="col-sm-6">
+								<div id="panel3-5" class="panel-body"></div>
+							</div>
+							<div class="col-sm-6">
+								<div id="panel3-6" class="panel-body"></div>
+							</div>
+						</div>
+					</div>
+				</div>
+
+				<div class="card pkmn-panel">
+					<div class="card-header p-0">
+						<button class="btn btn-sm btn-block d-flex card-collapse" data-toggle="collapse" href="#exclusive">
+							<i class="fas fa-chevron-down p-1 pr-2"></i>
+							<h5 class="d-inline self-align-start">Sacred Gold &amp; Storm Silver Exclusive</h5>
+						</button>
+					</div>
+					<div id="exclusive" class="card-body collapse">
+						<div class="row">
+							<div class="col-sm-6">
+								<div id="panel3-19" class="panel-body"></div>
+							</div>
+							<div class="col-sm-6">
+								<div id="panel3-20" class="panel-body"></div>
+							</div>
+						</div>
+					</div>
+				</div>
+
+				<div class="card pkmn-panel activities">
+					<div class="card-header p-0">
+						<button class="btn btn-sm btn-block d-flex card-collapse" data-toggle="collapse" href="#activities">
+							<i class="fas fa-chevron-down p-1 pr-2"></i>
+							<h5 class="d-inline self-align-start">Activities</h5>
+						</button>
+					</div>
+					<div id="activities" class="card-body collapse">
+						<div class="row">
+							<div class="col-sm-6">
+								<div id="panel3-17" class="panel-body"></div>
+							</div>
+							<div class="col-sm-6">
+								<div id="panel3-18" class="panel-body"></div>
+							</div>
+						</div>
+					</div>
+				</div>
+
+			</div>
+		</div>
+
+	</div>
+
+	<footer class="main-footer">
+		<hr class="bg-light"/>
+
+		<div class="row p-2 pt-5 justify-content-center">
+			<div class="col-12 col-sm-6 col-lg-3 col-xl-2 p-2">
+				<a class="link" href="/index.html">Pokemon Checklists</a>
+			</div>
+			<i class="fas fa-circle d-none d-lg-inline-block mt-2"></i>
+			<div class="col-12 col-sm-6 col-lg-2 col-xl-2 p-2">
+				<a class="link" href="https://bsky.app/profile/pkmnpostgame.bsky.social" rel="noopener noreferrer" target="_blank">Bluesky</a>
+			</div>
+			<i class="fas fa-circle d-none d-lg-inline-block mt-2"></i>
+			<div class="col-12 col-sm-6 col-lg-3 col-xl-2 p-2">
+				<a class="contactLink" href="mailto:pkmnPostGame@gmail.com">pkmnPostGame@gmail.com</a>
+			</div>
+			<i class="fas fa-circle d-none d-lg-inline-block mt-2"></i>
+			<div class="col-12 col-sm-6 col-lg-2 col-xl-2 p-2">
+				<a class="link" href="https://github.com/PhilMurwin/PokemonChecklists" rel="noopener noreferrer" target="_blank">Github</a>
+			</div>
+		</div>
+	</footer>
+
+	<script src="js/theme.js"></script>
+
+	<!-- Go to www.addthis.com/dashboard to customize your tools -->
+	<!-- <script type="text/javascript" src="//s7.addthis.com/js/300/addthis_widget.js#pubid=ra-5834a4d597b8f38b"></script> -->
+</body>
+</html>
