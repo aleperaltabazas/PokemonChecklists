@@ -1,0 +1,1425 @@
+{
+	"sgss": [
+		{
+			"task": "Capture 492 Different Pokemon (Required to Challenge Arceus)",
+			"category": "catchemall",
+			"markTask": false,
+			"row": 3,
+			"col": 1,
+			"subtasks": [
+				{
+					"task": "Capture all Unown for the rewards",
+					"tooltip": "Different Unown caught: 7 = TM10 Hidden Power, 14 = Up-Grade, 21 = Lucky Egg (Ruins of Alph)",
+					"id": "sub1"
+				},
+				{
+					"task": "Capture every Swarm Pokemon",
+					"tooltip": "Daily swarms only apply to certain areas",
+					"id": "sub2"
+				},
+				{
+					"task": "Use the Meridian Sound (Wednesday)",
+					"tooltip": "Replaces the Hoenn Sound: attracts evolved forms of the area's Pokemon, possibly under-levelled",
+					"id": "sub3"
+				},
+				{
+					"task": "Use the Pastoral Sound (Thursday)",
+					"tooltip": "Replaces the Sinnoh Sound: attracts rarer Pokemon, or ones not normally found in the area",
+					"id": "sub4"
+				},
+				{
+					"task": "Capture Phione (Rt. 40 / Rt. 41 by Surf)",
+					"tooltip": "2% chance per wild encounter on the water, Lv. 30. Other Surf Pokemon are also Lv. 30 there, so Repels do not work",
+					"id": "sub5"
+				},
+				{
+					"task": "Show Phione to the girl on the Rt. 40 shore",
+					"tooltip": "Reward: 5 Heart Scales",
+					"id": "sub6"
+				},
+				{
+					"task": "Get the Manaphy Egg (Kimono Girl, Rt. 40 beach)",
+					"tooltip": "Needs the Earth Badge. Walk around until it hatches",
+					"id": "sub7"
+				},
+				{
+					"task": "Collect Eevee from the Celadon Game Corner",
+					"tooltip": "Further Eevee and Tyrogue are available there",
+					"id": "sub8"
+				},
+				{
+					"task": "Evolve or breed what cannot be found wild",
+					"tooltip": "Some Pokemon can only be obtained by evolving or breeding",
+					"id": "sub9"
+				}
+			],
+			"id": "task1"
+		},
+		{
+			"task": "Obtain All Starter Pokemon",
+			"category": "catchemall",
+			"markTask": false,
+			"row": 3,
+			"col": 2,
+			"subtasks": [
+				{
+					"task": "Johto starters: talk to Prof. Elm in Silph Co. (Saffron City)",
+					"tooltip": "Needs two free party slots. You get the two you did not pick",
+					"id": "sub1"
+				},
+				{
+					"task": "Kanto starters: Juggler quiz, then show one to Prof. Oak",
+					"tooltip": "Juggler is in Violet City Pokemon Center (answer all four questions). Oak is on Route 12, in the old Super Rod house. Evolved is fine",
+					"id": "sub2"
+				},
+				{
+					"task": "Hoenn starters: quiz in Azalea Pokemon Center, then show one to Steven",
+					"tooltip": "Steven is in Pewter City. Evolved is fine",
+					"id": "sub3"
+				},
+				{
+					"task": "Sinnoh starters: Juggler quiz in Goldenrod, then show one to Cynthia",
+					"tooltip": "Cynthia is in the archaeological building in Goldenrod, after the Elite Four. Evolved is fine",
+					"id": "sub4"
+				}
+			],
+			"splitCol": 2,
+			"id": "task2"
+		},
+		{
+			"task": "Receive the Gift, Event and One-Time Pokemon",
+			"category": "catchemall",
+			"markTask": false,
+			"row": 3,
+			"col": 2,
+			"subtasks": [
+				{
+					"task": "Eevee (Cynthia outside Mr. Pokemon's house)",
+					"tooltip": "Lv. 5. Its first elemental attack is learned at Lv. 13",
+					"id": "sub1"
+				},
+				{
+					"task": "Castform (Ecruteak Pokemon Center)",
+					"tooltip": "Lv. 25, holding Mystic Water. Replaces Bill's Eevee",
+					"id": "sub2"
+				},
+				{
+					"task": "Riolu Egg (Riley, Mahogany Town)",
+					"tooltip": "Needs a free party slot",
+					"id": "sub3"
+				},
+				{
+					"task": "Rotom (thump the TV in your New Bark Town house)",
+					"tooltip": "Needs the Plain Badge. Lv. 20. A thief at the bottom of Goldenrod Mart teleports you to the room to change its form early",
+					"id": "sub4"
+				},
+				{
+					"task": "Spiritomb (throw an Odd Keystone in Slowpoke Well)",
+					"tooltip": "Cynthia gives you the keystone on the way to Goldenrod. Stand at the top of the ladder and press A. Lv. 20. More keystones from the S.S. Aqua captain after the Earth Badge",
+					"id": "sub5"
+				},
+				{
+					"task": "Surfing & Flying Pikachu (Caitlin, Cianwood beach)",
+					"tooltip": "Needs a Pokemon with 255 happiness behind you",
+					"id": "sub6"
+				},
+				{
+					"task": "Tyrogue (Karate King, Mt. Mortar)",
+					"tooltip": "Holds the Fist Plate",
+					"id": "sub7"
+				},
+				{
+					"task": "Dragonair with ExtremeSpeed (Dragon's Den Elder)",
+					"tooltip": "Lv. 45, holding the Draco Plate",
+					"id": "sub8"
+				},
+				{
+					"task": "Shiny Pseudo-Legendary (radio in Tohjo Falls)",
+					"tooltip": "Needs the Earth Badge. Lv. 60. Pick one of five stations: Sixteen Hours = Dragonite, The Black Rock = Tyranitar, Menacing Boom = Salamence, Cross Attack = Metagross, Jaws on Land = Garchomp",
+					"id": "sub9"
+				},
+				{
+					"task": "Togepi, Spearow and Shuckle",
+					"tooltip": "Unchanged from HG/SS",
+					"id": "sub10"
+				}
+			],
+			"splitCol": 2,
+			"id": "task3"
+		},
+		{
+			"task": "Capture Kanto & Johto Legendaries",
+			"category": "legendary",
+			"markTask": false,
+			"row": 3,
+			"col": 3,
+			"subtasks": [
+				{
+					"task": "Capture Raikou, Entei and Suicune",
+					"tooltip": "Unchanged from HG/SS. Enter the bottom of Burned Tower. Suicune also needs you to have seen the region",
+					"id": "sub1"
+				},
+				{
+					"task": "Capture Lugia or Ho-oh (first one)",
+					"tooltip": "Depends on your version. Lv. 50 now, instead of 45",
+					"id": "sub2"
+				},
+				{
+					"task": "Capture Celebi (Shrine, Ilex Forest)",
+					"tooltip": "Needs 16 badges and the Azure Flute. Only one chance to battle it. Lv. 45",
+					"id": "sub3"
+				},
+				{
+					"task": "Capture Articuno and Zapdos",
+					"tooltip": "Same spots as HG/SS, now Lv. 60. Zapdos needs 16 badges",
+					"id": "sub4"
+				},
+				{
+					"task": "Capture Heatran (Cinnabar Island, top)",
+					"tooltip": "Needs 16 badges. Rock Climb up and pick up the Magma Stone. Lv. 70",
+					"id": "sub5"
+				},
+				{
+					"task": "Capture Moltres (Cinnabar Gym)",
+					"tooltip": "Needs 16 badges and Heatran caught. Lv. 60",
+					"id": "sub6"
+				},
+				{
+					"task": "Trade the Magma Stone for the Azure Flute",
+					"tooltip": "Woman in a Lavender Town house",
+					"id": "sub7"
+				},
+				{
+					"task": "Capture Mewtwo (Cerulean Cave)",
+					"tooltip": "Needs 16 badges. Lv. 75. Check the same spot again afterwards for a surprise",
+					"id": "sub8"
+				},
+				{
+					"task": "Capture Mew (Viridian Forest)",
+					"tooltip": "Needs 16 badges. It teleports around the forest three times before you battle it. Lv. 45",
+					"id": "sub9"
+				},
+				{
+					"task": "Capture Snorlax (Rt. 11)",
+					"tooltip": "Needs the Kanto Radio Card expansion. Now Lv. 60 and a couple of steps right of the Diglett's Cave entrance",
+					"id": "sub10"
+				},
+				{
+					"task": "Capture the Red Gyarados (Lake of Rage)",
+					"tooltip": "Now Lv. 40",
+					"id": "sub11"
+				}
+			],
+			"splitCol": 2,
+			"id": "task4"
+		},
+		{
+			"task": "Capture Hoenn & Sinnoh Legendaries",
+			"category": "legendary",
+			"markTask": false,
+			"row": 3,
+			"col": 3,
+			"subtasks": [
+				{
+					"task": "Capture Latias or Latios (Roaming)",
+					"tooltip": "First one roams Kanto at Lv. 35 after you get the Poke Doll in Vermilion. Latias in Sacred Gold, Latios in Storm Silver",
+					"formats": [
+						{
+							"word": "Latias",
+							"format": "gold"
+						},
+						{
+							"word": "Latios",
+							"format": "silver"
+						},
+						{
+							"word": "Roaming",
+							"format": "red"
+						}
+					],
+					"id": "sub1"
+				},
+				{
+					"task": "Show it to Steven in Pewter City for the Enigma Crystal",
+					"tooltip": "Then have the man left of Cynthia in Goldenrod polish it into a Soul Dew",
+					"id": "sub2"
+				},
+				{
+					"task": "Capture the other Lati (Vermilion City plaque)",
+					"tooltip": "Needs the Soul Dew. One-time encounter, Lv. 40",
+					"id": "sub3"
+				},
+				{
+					"task": "Capture Regirock, Regice and Registeel (Lv. 40)",
+					"tooltip": "After the Elite Four: Oak gives the Lock Capsule in Olivine Harbour, take it to Cynthia in Goldenrod. Regirock bottom floor of Mt. Mortar, Regice second-to-bottom floor of Ice Path, Registeel Blackthorn side of Dark Cave",
+					"id": "sub4"
+				},
+				{
+					"task": "Capture Regigigas (Cinnabar, old Moltres room)",
+					"tooltip": "Needs 16 badges and the three Regis in your party. Interact with the tablet outside, then Rock Climb down. Lv. 75. No longer limited by Slow Start",
+					"id": "sub5"
+				},
+				{
+					"task": "Capture Groudon, Kyogre and Rayquaza (Embedded Tower, Rt. 47)",
+					"tooltip": "Defeat Red first, see Prof. Oak in Pallet Town, then Mr. Pokemon gives you the Red Orb (any version). Each capture changes the orb: Red, Blue, Jade. Rayquaza is Lv. 75",
+					"id": "sub6"
+				},
+				{
+					"task": "Capture Jirachi (back of Mt. Mortar)",
+					"tooltip": "Needs 16 badges and the Azure Flute. One chance. Pick the Lv. 45 Jirachi battle as your wish (other wishes: $300,000, a maxed Coin Case, lots of Rare Candies)",
+					"id": "sub7"
+				},
+				{
+					"task": "Capture Deoxys (Rt. 3 meteors)",
+					"tooltip": "Needs the Earth Badge. Stand in the center of the four meteors between midnight and 4am. Lv. 60",
+					"id": "sub8"
+				},
+				{
+					"task": "Capture Uxie, Mesprit and Azelf (Sinjoh Ruins, Mystri Stage)",
+					"tooltip": "Finish the Power Plant event to get the Red Chain, then Cynthia in Goldenrod teleports you. Lv. 50",
+					"id": "sub9"
+				},
+				{
+					"task": "Capture Dialga, Palkia and Giratina (Mystri Stage)",
+					"tooltip": "Needs the Earth Badge and the pixie trio caught. Stand in the center of the stage. Lv. 70. Each gives its Orb item",
+					"id": "sub10"
+				},
+				{
+					"task": "Capture Cresselia (Mt. Moon pond)",
+					"tooltip": "Needs 16 badges. Sleep in your New Bark Town bed to get the nightmare, then visit Mt. Moon when the Clefairy are not dancing. Lv. 50. Gives the Lunar Wing",
+					"id": "sub11"
+				},
+				{
+					"task": "Capture Darkrai (your New Bark Town bed)",
+					"tooltip": "Needs 16 badges and the Lunar Wing. Sleep again. Lv. 50. Repeatable",
+					"id": "sub12"
+				},
+				{
+					"task": "Capture Shaymin (National Park)",
+					"tooltip": "Needs 16 badges and the Azure Flute. Play the flute when you talk to it. Lv. 45. The Goldenrod flower shop girl hints at it after the Earth Badge",
+					"id": "sub13"
+				}
+			],
+			"splitCol": 2,
+			"id": "task5"
+		},
+		{
+			"task": "Capture Arceus (Mystri Stage) - Finishes the Hack",
+			"category": "legendary",
+			"markTask": false,
+			"row": 3,
+			"col": 3,
+			"subtasks": [
+				{
+					"task": "Capture 492 different Pokemon",
+					"tooltip": "Every other Pokemon in the game. See the Gotta Catch 'Em All section",
+					"id": "sub1"
+				},
+				{
+					"task": "Flame Plate",
+					"tooltip": "Dirt pile on Bellchime Trail, hidden between some trees",
+					"id": "sub2"
+				},
+				{
+					"task": "Splash Plate",
+					"tooltip": "S.S. Aqua main room: show the guy on the left a Phione, then a Manaphy",
+					"id": "sub3"
+				},
+				{
+					"task": "Icicle Plate",
+					"tooltip": "Snow pile hidden behind a wall in the snowy outside of Sinjoh Ruins",
+					"id": "sub4"
+				},
+				{
+					"task": "Toxic Plate",
+					"tooltip": "Needs the Hive Badge. Interact with the bin in Elm's lab, New Bark Town",
+					"id": "sub5"
+				},
+				{
+					"task": "Mind Plate",
+					"tooltip": "Saffron City, Mr. Psychic's house: show the new character a fully evolved Alakazam, Gardevoir, Gallade or Metagross in front of your party",
+					"id": "sub6"
+				},
+				{
+					"task": "Zap Plate",
+					"tooltip": "Bookcase bottom-right of the room in the Power Plant, once it is running again",
+					"id": "sub7"
+				},
+				{
+					"task": "Meadow Plate",
+					"tooltip": "Route 39: dance with a Bellossom for the girl by the trees (also gives TM53)",
+					"id": "sub8"
+				},
+				{
+					"task": "Fist Plate",
+					"tooltip": "Held by the Tyrogue from the Karate King in Mt. Mortar",
+					"id": "sub9"
+				},
+				{
+					"task": "Sky Plate",
+					"tooltip": "Snow pile directly in front of Red at the top of Mt. Silver",
+					"id": "sub10"
+				},
+				{
+					"task": "Earth Plate",
+					"tooltip": "Item ball on a higher area of Diglett's Cave, reached with Rock Climb",
+					"id": "sub11"
+				},
+				{
+					"task": "Insect Plate",
+					"tooltip": "National Park: interact with the spot the north-center trainer stood on during the Bug Catching Contest",
+					"id": "sub12"
+				},
+				{
+					"task": "Stone Plate",
+					"tooltip": "Dirt pile right of Pewter Museum (bottom-right corner before the ledge if it is missing)",
+					"id": "sub13"
+				},
+				{
+					"task": "Spooky Plate",
+					"tooltip": "Lavender Town cemetery: pay respects to the woman's Pokemon",
+					"id": "sub14"
+				},
+				{
+					"task": "Draco Plate",
+					"tooltip": "Held by the Dragonair from the Dragon's Den Elder",
+					"id": "sub15"
+				},
+				{
+					"task": "Dread Plate",
+					"tooltip": "Olivine Lighthouse woman: give her 15 Poke Balls and a Destiny Knot (item ball on Route 27). She drops the plate",
+					"id": "sub16"
+				},
+				{
+					"task": "Iron Plate",
+					"tooltip": "Steven gives it automatically in the gatehouse between Ecruteak City and Route 38",
+					"id": "sub17"
+				},
+				{
+					"task": "Stand in the center of the Mystri Stage and battle Arceus",
+					"tooltip": "One chance only. Running or KOing it counts as the bad ending. The credits roll afterwards either way, and capturing it locks you out of Sinjoh Ruins",
+					"id": "sub18"
+				}
+			],
+			"splitCol": 2,
+			"id": "task6"
+		},
+		{
+			"task": "Complete Elite Four Rematch (Post Kanto)",
+			"category": "battle",
+			"markTask": false,
+			"row": 3,
+			"col": 13,
+			"tooltip": "Second round of the Pokemon League after you have beaten Kanto",
+			"subtasks": [
+				{
+					"task": "Will (Lv. 78-81)",
+					"id": "sub1"
+				},
+				{
+					"task": "Koga (Lv. 78-81)",
+					"id": "sub2"
+				},
+				{
+					"task": "Bruno (Lv. 78-81)",
+					"id": "sub3"
+				},
+				{
+					"task": "Karen (Lv. 78-81)",
+					"id": "sub4"
+				},
+				{
+					"task": "Lance (Lv. 80-88)",
+					"id": "sub5"
+				}
+			],
+			"id": "task7"
+		},
+		{
+			"task": "Complete Gym Leader Rematches (Saffron City Dojo)",
+			"category": "battle",
+			"markTask": false,
+			"row": 3,
+			"col": 13,
+			"tooltip": "Rematch windows come from the trainer roster doc. Also fought during the Battle Marathon",
+			"subtasks": [
+				{
+					"task": "Falkner (Lv. 64-72)",
+					"tooltip": "Rematch window: Saturday 4:00am - 9:59am",
+					"id": "sub1"
+				},
+				{
+					"task": "Bugsy (Lv. 68-72)",
+					"tooltip": "Rematch window: Thursday 10:00am - 7:59pm",
+					"id": "sub2"
+				},
+				{
+					"task": "Whitney (Lv. 69-73)",
+					"tooltip": "Rematch window: Saturday 10:00am - 7:59pm",
+					"id": "sub3"
+				},
+				{
+					"task": "Morty (Lv. 68-74)",
+					"tooltip": "Rematch window: Tuesday 8:00pm - 3:59am",
+					"id": "sub4"
+				},
+				{
+					"task": "Chuck (Lv. 70-75)",
+					"tooltip": "Rematch window: Wednesday 8:00pm - 3:59am",
+					"id": "sub5"
+				},
+				{
+					"task": "Jasmine (Lv. 68-78)",
+					"tooltip": "Rematch window: Wednesday 10:00am - 7:59pm",
+					"id": "sub6"
+				},
+				{
+					"task": "Pryce (Lv. 70-76)",
+					"tooltip": "Rematch window: Monday 4:00am - 9:59am",
+					"id": "sub7"
+				},
+				{
+					"task": "Claire (Lv. 72-78)",
+					"tooltip": "Rematch window: Friday 8:00pm - 3:59am",
+					"id": "sub8"
+				},
+				{
+					"task": "Brock (Lv. 66-73)",
+					"tooltip": "Rematch window: Saturday 8:00pm - 3:59am",
+					"id": "sub9"
+				},
+				{
+					"task": "Misty (Lv. 68-72)",
+					"tooltip": "Rematch window: Wednesday 4:00am - 9:59am",
+					"id": "sub10"
+				},
+				{
+					"task": "Lt. Surge (Lv. 70-74)",
+					"tooltip": "Rematch window: Friday 4:00am - 9:59am",
+					"id": "sub11"
+				},
+				{
+					"task": "Erika (Lv. 72-76)",
+					"tooltip": "Rematch window: Sunday 4:00am - 9:59am",
+					"id": "sub12"
+				},
+				{
+					"task": "Janine (Lv. 66-72)",
+					"tooltip": "Rematch window: Monday 10:00am - 7:59pm",
+					"id": "sub13"
+				},
+				{
+					"task": "Sabrina (Lv. 70-76)",
+					"tooltip": "Rematch window: 10:00am - 7:59pm (day is written as 'S' in the roster doc)",
+					"id": "sub14"
+				},
+				{
+					"task": "Blaine (Lv. 72-78)",
+					"tooltip": "Rematch window: Tuesday 10:00am - 7:59pm",
+					"id": "sub15"
+				},
+				{
+					"task": "Blue (Lv. 78-82)",
+					"tooltip": "Rematch window: Sunday 8:00pm - 3:59am",
+					"id": "sub16"
+				}
+			],
+			"splitCol": 2,
+			"id": "task8"
+		},
+		{
+			"task": "Defeat the Battle Marathon Bosses (Saffron City Dojo)",
+			"category": "battle",
+			"markTask": false,
+			"row": 3,
+			"col": 13,
+			"tooltip": "Listed as Battle Marathon only in the trainer roster doc",
+			"subtasks": [
+				{
+					"task": "Executive Proton (Lv. 68-73)",
+					"id": "sub1"
+				},
+				{
+					"task": "Executive Petrel (Lv. 68-75)",
+					"id": "sub2"
+				},
+				{
+					"task": "Executive Ariana (Lv. 70-76)",
+					"id": "sub3"
+				},
+				{
+					"task": "Executive Archer (Lv. 73-78)",
+					"id": "sub4"
+				},
+				{
+					"task": "Rocket Boss Giovanni (Lv. 76-82)",
+					"id": "sub5"
+				}
+			],
+			"id": "task9"
+		},
+		{
+			"task": "Beat Red (Located: Top of Mt. Silver)",
+			"category": "battle",
+			"markTask": false,
+			"row": 3,
+			"col": 13,
+			"tooltip": "Pikachu Lv. 94, Espeon, Snorlax Lv. 88, Venusaur, Charizard, Blastoise Lv. 90",
+			"id": "task10"
+		},
+		{
+			"task": "Defeat your Rival 12 times",
+			"category": "battle",
+			"markTask": false,
+			"row": 3,
+			"col": 14,
+			"tooltip": "Locations follow the HG/SS checklist. Rival levels in this hack are much higher",
+			"subtasks": [
+				{
+					"task": "Cherrygrove City",
+					"id": "sub1"
+				},
+				{
+					"task": "Sprout Tower",
+					"id": "sub2"
+				},
+				{
+					"task": "Azalea Town",
+					"id": "sub3"
+				},
+				{
+					"task": "Burned Tower",
+					"id": "sub4"
+				},
+				{
+					"task": "Olivine City",
+					"id": "sub5"
+				},
+				{
+					"task": "Mahogany - Rocket Hideout",
+					"id": "sub6"
+				},
+				{
+					"task": "Goldenrod Radio Tower",
+					"id": "sub7"
+				},
+				{
+					"task": "Goldenrod Underground",
+					"id": "sub8"
+				},
+				{
+					"task": "Victory Road",
+					"id": "sub9"
+				},
+				{
+					"task": "Mt. Moon",
+					"id": "sub10"
+				},
+				{
+					"task": "Dragon's Den",
+					"id": "sub11"
+				},
+				{
+					"task": "Pokemon League",
+					"tooltip": "Enter the Pokemon League on Monday or Wednesday (post game) to challenge your rival. Lv. 76-78",
+					"id": "sub12"
+				}
+			],
+			"splitCol": 2,
+			"id": "task11"
+		},
+		{
+			"task": "Collect Silver and Gold Prints for Battle Frontier",
+			"category": "battle",
+			"markTask": false,
+			"row": 3,
+			"col": 14,
+			"tooltip": "You can enter the Battle Frontier right after earning the Mineral Badge from Jasmine",
+			"subtasks": [
+				{
+					"task": "Battle Tower - Palmer",
+					"id": "sub1"
+				},
+				{
+					"task": "Battle Factory - Thorton",
+					"id": "sub2"
+				},
+				{
+					"task": "Battle Arcade - Dahlia",
+					"id": "sub3"
+				},
+				{
+					"task": "Battle Castle - Darach & Caitlin",
+					"id": "sub4"
+				},
+				{
+					"task": "Battle Hall - Argenta",
+					"id": "sub5"
+				}
+			],
+			"id": "task12"
+		},
+		{
+			"task": "Obtain Black 5 Star Trainer Card",
+			"category": "upgrades",
+			"markTask": false,
+			"row": 3,
+			"col": 5,
+			"tooltip": "Taken from the original HG/SS checklist. Not covered by the mod documentation",
+			"subtasks": [
+				{
+					"task": "Defeat the Elite Four",
+					"id": "sub1"
+				},
+				{
+					"task": "Collect 5 Shiny Leaves",
+					"id": "sub2"
+				},
+				{
+					"task": "Defeat All Records for Pokeathalon Events",
+					"id": "sub3"
+				},
+				{
+					"task": "Get a 100 Streak in the Battle Tower",
+					"id": "sub4"
+				},
+				{
+					"task": "Complete the Pokedex without Arceus (492)",
+					"id": "sub5"
+				}
+			],
+			"id": "task13"
+		},
+		{
+			"task": "Hall of Fame at Pokeathalon",
+			"category": "activities",
+			"markTask": false,
+			"row": 3,
+			"col": 17,
+			"tooltip": "Taken from the original HG/SS checklist",
+			"subtasks": [
+				{
+					"task": "Hurdle Dash Highscore (80.0)",
+					"id": "sub1"
+				},
+				{
+					"task": "Lamp Jump Highscore (500)",
+					"id": "sub2"
+				},
+				{
+					"task": "Ring Toss Highscore (100)",
+					"id": "sub3"
+				},
+				{
+					"task": "Snow Throw Highscore (55)",
+					"id": "sub4"
+				},
+				{
+					"task": "Relay Run Highscore (16)",
+					"id": "sub5"
+				},
+				{
+					"task": "Block Smash Highscore (130)",
+					"id": "sub6"
+				},
+				{
+					"task": "Circle Push Highscore (60)",
+					"id": "sub7"
+				},
+				{
+					"task": "Pennant Capture Highscore (50)",
+					"id": "sub8"
+				},
+				{
+					"task": "Disc Catch Highscore (70)",
+					"id": "sub9"
+				},
+				{
+					"task": "Goal Roal Highscore (9)",
+					"id": "sub10"
+				}
+			],
+			"splitCol": 2,
+			"id": "task14"
+		},
+		{
+			"task": "Take all Commemorative Photos (62)",
+			"category": "activities",
+			"markTask": false,
+			"row": 3,
+			"col": 18,
+			"tooltip": "Taken from the original HG/SS checklist",
+			"subtasks": [
+				{
+					"task": "46 Location Based Photos",
+					"id": "sub1"
+				},
+				{
+					"task": "16 Gym Leader Photos",
+					"id": "sub2"
+				}
+			],
+			"id": "task15"
+		},
+		{
+			"task": "Use Evolution Items from the Menu",
+			"category": "mod",
+			"markTask": false,
+			"row": 3,
+			"col": 19,
+			"tooltip": "Evolution items are all available before the first Elite Four",
+			"subtasks": [
+				{
+					"task": "Use-from-menu instead of trading: Clamperl, Dusclops, Electabuzz, Magmar, Onix, Poliwhirl, Porygon, Porygon2, Rhydon, Scyther, Seadra, Slowpoke",
+					"tooltip": "Use the held item like an evolutionary stone. No trade needed",
+					"id": "sub1"
+				},
+				{
+					"task": "Covenant Orb: Kadabra, Machoke, Graveler, Haunter",
+					"tooltip": "One is received automatically after finishing any in-game trade",
+					"id": "sub2"
+				},
+				{
+					"task": "Voltaic Ore: Magneton, Nosepass",
+					"tooltip": "Route 42 by the apricorn trees; past the whirlpool on Route 27",
+					"id": "sub3"
+				},
+				{
+					"task": "Aubade Orb: Espeon",
+					"tooltip": "Sprout Tower head sage; item ball on Route 42",
+					"id": "sub4"
+				},
+				{
+					"task": "Serenade Orb: Umbreon",
+					"tooltip": "Sprout Tower head sage; item ball behind the 'LIGHT' wall in Ruins of Alph",
+					"id": "sub5"
+				},
+				{
+					"task": "Woodland Ore: Leafeon",
+					"tooltip": "Sprout Tower head sage; item ball in Ilex Forest",
+					"id": "sub6"
+				},
+				{
+					"task": "Chilled Ore: Glaceon",
+					"tooltip": "Sprout Tower head sage; item ball in Ice Path",
+					"id": "sub7"
+				},
+				{
+					"task": "Feebas: groom it or get haircuts 8 times total",
+					"tooltip": "Evolution unchanged. Raise Beauty with Daisy's grooming or the haircut",
+					"id": "sub8"
+				}
+			],
+			"id": "task16"
+		},
+		{
+			"task": "Collect the Trade-Evolution Items",
+			"category": "mod",
+			"markTask": false,
+			"row": 3,
+			"col": 19,
+			"subtasks": [
+				{
+					"task": "Metal Coat",
+					"tooltip": "Man in a house in Olivine City",
+					"id": "sub1"
+				},
+				{
+					"task": "King's Rock",
+					"tooltip": "Man in Mahogany Pokemon Center",
+					"id": "sub2"
+				},
+				{
+					"task": "Dragon Scale",
+					"tooltip": "Gift in Blackthorn City Pokemon Center",
+					"id": "sub3"
+				},
+				{
+					"task": "DeepSeaTooth and DeepSeaScale",
+					"tooltip": "Hidden on the Route 47 beach: Scale near the Embedded Tower entrance, Tooth near the Cliff Cave exit",
+					"id": "sub4"
+				},
+				{
+					"task": "Electirizer",
+					"tooltip": "Route 44",
+					"id": "sub5"
+				},
+				{
+					"task": "Magmarizer",
+					"tooltip": "Ice Path, top floor",
+					"id": "sub6"
+				},
+				{
+					"task": "Protector",
+					"tooltip": "First room of Victory Road",
+					"id": "sub7"
+				},
+				{
+					"task": "Reaper Cloth",
+					"tooltip": "Dark Cave, when entering from the Blackthorn side",
+					"id": "sub8"
+				},
+				{
+					"task": "Up-Grade",
+					"tooltip": "Gift in Ruins of Alph for 14 Unown; man in Safari Zone Pokemon Center once the Rocket invasion is gone",
+					"id": "sub9"
+				},
+				{
+					"task": "Dubious Disc",
+					"tooltip": "Team Rocket's Hideout",
+					"id": "sub10"
+				},
+				{
+					"task": "Razor Claw",
+					"tooltip": "Man in a house in Cianwood",
+					"id": "sub11"
+				},
+				{
+					"task": "Razor Fang",
+					"tooltip": "Man in a house in Cianwood",
+					"id": "sub12"
+				},
+				{
+					"task": "Oval Stone",
+					"tooltip": "Item ball on Route 34",
+					"id": "sub13"
+				}
+			],
+			"splitCol": 2,
+			"id": "task17"
+		},
+		{
+			"task": "Collect the Evolution Stones",
+			"category": "mod",
+			"markTask": false,
+			"row": 3,
+			"col": 19,
+			"subtasks": [
+				{
+					"task": "Fire, Thunder and Water Stone",
+					"tooltip": "Sprout Tower head sage; also sold in Goldenrod",
+					"id": "sub1"
+				},
+				{
+					"task": "Leaf Stone",
+					"tooltip": "Sold in Goldenrod",
+					"id": "sub2"
+				},
+				{
+					"task": "Moon Stone",
+					"tooltip": "Man in Olivine City at night, once a day",
+					"id": "sub3"
+				},
+				{
+					"task": "Sun Stone",
+					"tooltip": "Man in Olivine City during the day, once a day",
+					"id": "sub4"
+				},
+				{
+					"task": "Dawn Stone",
+					"tooltip": "Item ball on Route 35; sold in Blackthorn",
+					"id": "sub5"
+				},
+				{
+					"task": "Dusk Stone",
+					"tooltip": "Mt. Mortar second room; sold in Blackthorn",
+					"id": "sub6"
+				},
+				{
+					"task": "Shiny Stone",
+					"tooltip": "Battle Frontier entrance; sold in Blackthorn",
+					"id": "sub7"
+				}
+			],
+			"id": "task18"
+		},
+		{
+			"task": "Get the Key Items and Gifts",
+			"category": "mod",
+			"markTask": false,
+			"row": 3,
+			"col": 20,
+			"subtasks": [
+				{
+					"task": "Old Rod",
+					"tooltip": "Guide Gent in Cherrygrove City",
+					"id": "sub1"
+				},
+				{
+					"task": "Good Rod",
+					"tooltip": "Fisherman in Olivine's diner",
+					"id": "sub2"
+				},
+				{
+					"task": "Super Rod",
+					"tooltip": "Fisherman in Blackthorn City",
+					"id": "sub3"
+				},
+				{
+					"task": "Bicycle and GB Sounds",
+					"tooltip": "Given by your mother at the start of the game",
+					"id": "sub4"
+				},
+				{
+					"task": "Exp. Share",
+					"tooltip": "Scientist in Violet City Pokemon Center",
+					"id": "sub5"
+				},
+				{
+					"task": "Lucky Egg",
+					"tooltip": "Mr. Pokemon for the Red Scale; also a man in Ruins of Alph for 21 Unown",
+					"id": "sub6"
+				},
+				{
+					"task": "Hold items (Thick Club, Light Ball, Stick...)",
+					"tooltip": "Woman in the Goldenrod Magnet Train station gives the item when you show the matching Pokemon",
+					"id": "sub7"
+				},
+				{
+					"task": "Fossils (one of each)",
+					"tooltip": "Free from the man in Goldenrod's Archaeological Center (old Bike Shop). The Old Amber must be found normally",
+					"id": "sub8"
+				},
+				{
+					"task": "Revive fossils in Goldenrod",
+					"id": "sub9"
+				},
+				{
+					"task": "Move Relearner and Move Deleter",
+					"tooltip": "Top-left house in Cianwood City",
+					"id": "sub10"
+				}
+			],
+			"id": "task19"
+		},
+		{
+			"task": "Collect all 92 TMs",
+			"category": "mod",
+			"markTask": false,
+			"row": 3,
+			"col": 20,
+			"tooltip": "TM locations are heavily shuffled in this hack. Hover a TM for where to get it; the ones with no note are unchanged from HG/SS",
+			"subtasks": [
+				{
+					"task": "TM01 Focus Punch",
+					"tooltip": "Also purchasable in Saffron City.",
+					"id": "sub1"
+				},
+				{
+					"task": "TM02 Dragon Claw",
+					"tooltip": "Removed from Route 26; now only available in Goldenrod lottery.",
+					"id": "sub2"
+				},
+				{
+					"task": "TM03 Water Pulse",
+					"tooltip": "Also received from a Fisherman in Route 32's Pokémon Center.",
+					"id": "sub3"
+				},
+				{
+					"task": "TM04 Calm Mind",
+					"tooltip": "Received from a man in Goldenrod City's Pokémon Center.",
+					"id": "sub4"
+				},
+				{
+					"task": "TM05 Roar",
+					"id": "sub5"
+				},
+				{
+					"task": "TM06 Toxic",
+					"tooltip": "Automatically obtained after defeating Petrel in the Cliff Cave.",
+					"id": "sub6"
+				},
+				{
+					"task": "TM07 Hail",
+					"tooltip": "Also buyable from the shop in Mahogany Town.",
+					"id": "sub7"
+				},
+				{
+					"task": "TM08 Bulk Up",
+					"tooltip": "Received from a man in Goldenrod City's Pokémon Center.",
+					"id": "sub8"
+				},
+				{
+					"task": "TM09 Bullet Seed",
+					"id": "sub9"
+				},
+				{
+					"task": "TM10 Hidden Power",
+					"tooltip": "Received as a reward in the Ruins of Alph for capturing 7 different types of Unown.",
+					"id": "sub10"
+				},
+				{
+					"task": "TM11 Sunny Day",
+					"tooltip": "Also buyable from the shop in Mahogany Town.",
+					"id": "sub11"
+				},
+				{
+					"task": "TM12 Taunt",
+					"tooltip": "The copy in Burned Tower has been removed.",
+					"id": "sub12"
+				},
+				{
+					"task": "TM13 Ice Beam",
+					"tooltip": "Also found in Ice Path. Reduced to 4,000 Coins in Goldenrod Game Corner.",
+					"id": "sub13"
+				},
+				{
+					"task": "TM14 Blizzard",
+					"id": "sub14"
+				},
+				{
+					"task": "TM15 Hyper Beam",
+					"id": "sub15"
+				},
+				{
+					"task": "TM16 Reflect",
+					"id": "sub16"
+				},
+				{
+					"task": "TM17 Protect",
+					"id": "sub17"
+				},
+				{
+					"task": "TM18 Rain Dance",
+					"tooltip": "Also buyable from the shop in Mahogany Town.",
+					"id": "sub18"
+				},
+				{
+					"task": "TM19 Giga Drain",
+					"tooltip": "Also found in an item ball on Route 39.",
+					"id": "sub19"
+				},
+				{
+					"task": "TM20 Safeguard",
+					"id": "sub20"
+				},
+				{
+					"task": "TM21 Frustration",
+					"id": "sub21"
+				},
+				{
+					"task": "TM22 SolarBeam",
+					"id": "sub22"
+				},
+				{
+					"task": "TM23 Iron Tail",
+					"tooltip": "Also purchasable in Pewter City.",
+					"id": "sub23"
+				},
+				{
+					"task": "TM24 Thunderbolt",
+					"tooltip": "Also found on small shore right of Olivine Lighthouse. Reduced to 4,000 Coins in Goldenrod Game Corner.",
+					"id": "sub24"
+				},
+				{
+					"task": "TM25 Thunder",
+					"id": "sub25"
+				},
+				{
+					"task": "TM26 Earthquake",
+					"tooltip": "Purchasable in Celadon City.",
+					"id": "sub26"
+				},
+				{
+					"task": "TM27 Return",
+					"id": "sub27"
+				},
+				{
+					"task": "TM28 Dig",
+					"tooltip": "Removed from Celadon City, purchasable in Goldenrod City.",
+					"id": "sub28"
+				},
+				{
+					"task": "TM29 Psychic",
+					"tooltip": "Also found to the bottom-right of the Ruins of Alph.",
+					"id": "sub29"
+				},
+				{
+					"task": "TM30 Shadow Ball",
+					"tooltip": "Also purchasable from Lavender Town.",
+					"id": "sub30"
+				},
+				{
+					"task": "TM31 Brick Break",
+					"tooltip": "Received from a man on Route 36.",
+					"id": "sub31"
+				},
+				{
+					"task": "TM32 Double Team",
+					"id": "sub32"
+				},
+				{
+					"task": "TM33 Light Screen",
+					"id": "sub33"
+				},
+				{
+					"task": "TM34 Shock Wave",
+					"tooltip": "Received from a man in Azalea Pokémon Center.",
+					"id": "sub34"
+				},
+				{
+					"task": "TM35 Flamethrower",
+					"tooltip": "Also found on Bellchime Trail. Reduced to 4,000 Coins in Goldenrod Game Corner.",
+					"id": "sub35"
+				},
+				{
+					"task": "TM36 Sludge Bomb",
+					"id": "sub36"
+				},
+				{
+					"task": "TM37 Sandstorm",
+					"tooltip": "Also buyable from shop in Mahogany Town.",
+					"id": "sub37"
+				},
+				{
+					"task": "TM38 Fire Blast",
+					"id": "sub38"
+				},
+				{
+					"task": "TM39 Rock Tomb",
+					"id": "sub39"
+				},
+				{
+					"task": "TM40 Aerial Ace",
+					"tooltip": "Also obtainable on Route 34.",
+					"id": "sub40"
+				},
+				{
+					"task": "TM41 Torment",
+					"id": "sub41"
+				},
+				{
+					"task": "TM42 Facade",
+					"id": "sub42"
+				},
+				{
+					"task": "TM43 Secret Power",
+					"id": "sub43"
+				},
+				{
+					"task": "TM44 Rest",
+					"id": "sub44"
+				},
+				{
+					"task": "TM45 Attract",
+					"tooltip": "Also purchasable in Vermilion City.",
+					"id": "sub45"
+				},
+				{
+					"task": "TM46 Thief",
+					"tooltip": "Removed from Rocket Hideout; obtainable from a man in Azalea Town.",
+					"id": "sub46"
+				},
+				{
+					"task": "TM47 Steel Wing",
+					"tooltip": "Found in an item ball in Olivine Lighthouse.",
+					"id": "sub47"
+				},
+				{
+					"task": "TM48 Skill Swap",
+					"tooltip": "Also buyable from shop in Mahogany Town.",
+					"id": "sub48"
+				},
+				{
+					"task": "TM49 Snatch",
+					"id": "sub49"
+				},
+				{
+					"task": "TM50 Overheat",
+					"tooltip": "Also obtainable in Burned Tower basement.",
+					"id": "sub50"
+				},
+				{
+					"task": "TM51 Roost",
+					"tooltip": "Also purchasable in Goldenrod City.",
+					"id": "sub51"
+				},
+				{
+					"task": "TM52 Focus Blast",
+					"id": "sub52"
+				},
+				{
+					"task": "TM53 Energy Ball",
+					"tooltip": "Received as a gift from a girl on Route 39; buyable in Celadon.",
+					"id": "sub53"
+				},
+				{
+					"task": "TM54 False Swipe",
+					"id": "sub54"
+				},
+				{
+					"task": "TM55 Brine",
+					"tooltip": "Removed from Celadon Mart; buyable in Goldenrod Mart.",
+					"id": "sub55"
+				},
+				{
+					"task": "TM56 Fling",
+					"id": "sub56"
+				},
+				{
+					"task": "TM57 Charge Beam",
+					"tooltip": "Removed from Olivine City.",
+					"id": "sub57"
+				},
+				{
+					"task": "TM58 Endure",
+					"id": "sub58"
+				},
+				{
+					"task": "TM59 Dragon Pulse",
+					"tooltip": "Also purchasable in Cerulean City.",
+					"id": "sub59"
+				},
+				{
+					"task": "TM60 Drain Punch",
+					"id": "sub60"
+				},
+				{
+					"task": "TM61 Will-O-Wisp",
+					"tooltip": "Obtained from Fantina in Ecruteak's Mart.",
+					"id": "sub61"
+				},
+				{
+					"task": "TM62 Silver Wind",
+					"tooltip": "Found on Route 39.",
+					"id": "sub62"
+				},
+				{
+					"task": "TM63 Embargo",
+					"tooltip": "Shifted to Route 40.",
+					"id": "sub63"
+				},
+				{
+					"task": "TM64 Explosion",
+					"id": "sub64"
+				},
+				{
+					"task": "TM65 Shadow Claw",
+					"tooltip": "Moved to Ecruteak City.",
+					"id": "sub65"
+				},
+				{
+					"task": "TM66 Payback",
+					"id": "sub66"
+				},
+				{
+					"task": "TM67 Recycle",
+					"id": "sub67"
+				},
+				{
+					"task": "TM68 Giga Impact",
+					"id": "sub68"
+				},
+				{
+					"task": "TM69 Rock Polish",
+					"id": "sub69"
+				},
+				{
+					"task": "TM70 Flash",
+					"tooltip": "Removed from Goldenrod; given as a free gift in Route 10 Pokémon Center.",
+					"id": "sub70"
+				},
+				{
+					"task": "TM71 Stone Edge",
+					"tooltip": "Obtainable from a man in Indigo Plateau; purchasable in Celadon City.",
+					"id": "sub71"
+				},
+				{
+					"task": "TM72 Avalanche",
+					"id": "sub72"
+				},
+				{
+					"task": "TM73 Thunder Wave",
+					"tooltip": "Obtained from Volkner in Olivine Lighthouse.",
+					"id": "sub73"
+				},
+				{
+					"task": "TM74 Gyro Ball",
+					"id": "sub74"
+				},
+				{
+					"task": "TM75 Swords Dance",
+					"id": "sub75"
+				},
+				{
+					"task": "TM76 Stealth Rock",
+					"tooltip": "Found on the ground in the middle entrance of Mt. Mortar.",
+					"id": "sub76"
+				},
+				{
+					"task": "TM77 Psych Up",
+					"id": "sub77"
+				},
+				{
+					"task": "TM78 Captivate",
+					"id": "sub78"
+				},
+				{
+					"task": "TM79 Dark Pulse",
+					"id": "sub79"
+				},
+				{
+					"task": "TM80 Rock Slide",
+					"tooltip": "Also in Ruins of Alph, behind the 'LIGHT' door.",
+					"id": "sub80"
+				},
+				{
+					"task": "TM81 X-Scissor",
+					"tooltip": "Received from a Bug Catcher in Ilex Forest; buyable in Celadon.",
+					"id": "sub81"
+				},
+				{
+					"task": "TM82 Sleep Talk",
+					"id": "sub82"
+				},
+				{
+					"task": "TM83 Natural Gift",
+					"tooltip": "Removed from Goldenrod Mart.",
+					"id": "sub83"
+				},
+				{
+					"task": "TM84 Poison Jab",
+					"tooltip": "Also automatically obtained after battling Ariana on Route 47.",
+					"id": "sub84"
+				},
+				{
+					"task": "TM85 Dream Eater",
+					"id": "sub85"
+				},
+				{
+					"task": "TM86 Grass Knot",
+					"tooltip": "Obtainable from Gardenia in Ilex Forest; buyable at Goldenrod Dept. Store.",
+					"id": "sub86"
+				},
+				{
+					"task": "TM87 Swagger",
+					"id": "sub87"
+				},
+				{
+					"task": "TM88 Pluck",
+					"id": "sub88"
+				},
+				{
+					"task": "TM89 U-turn",
+					"tooltip": "Also buyable in Viridian City.",
+					"id": "sub89"
+				},
+				{
+					"task": "TM90 Substitute",
+					"id": "sub90"
+				},
+				{
+					"task": "TM91 Flash Cannon",
+					"id": "sub91"
+				},
+				{
+					"task": "TM92 Trick Room",
+					"tooltip": "Also obtainable from a clown in Ecruteak City.",
+					"id": "sub92"
+				}
+			],
+			"splitCol": 2,
+			"id": "task20"
+		}
+	]
+}

@@ -24,7 +24,8 @@
 			{"itemname":"Separator"},
 			{"itemname":"Diamond & Pearl Post Game", "link":"dp_checklist.html"},
 			{"itemname":"Platinum Post Game", "link":"plat_checklist.html"},
-			{"itemname":"HG & SS Post Game", "link":"hgss_checklist.html"}
+			{"itemname":"HG & SS Post Game", "link":"hgss_checklist.html"},
+			{"itemname":"Sacred Gold & Storm Silver Post Game", "link":"sgss_checklist.html"}
 		]
 	},
 	{"itemname":"Gen 5-6",
