@@ -1,0 +1,1263 @@
+{
+ "bbvw": [
+  {
+   "id": "task1",
+   "task": "Complete the Unova Pokedex (152)",
+   "category": "catchemall",
+   "row": 3,
+   "col": 1,
+   "subtasks": [
+    {
+     "id": "sub1",
+     "task": "Victini (needs the Liberty Ticket wonder card, see Liberty Ticket Equipment/Guide.txt)"
+    },
+    {
+     "id": "sub2",
+     "task": "Zorua (now wild: Lostlorn Forest, special grass, 5%)"
+    },
+    {
+     "id": "sub3",
+     "task": "Zoroark (evolve Zorua)"
+    }
+   ],
+   "markTask": false
+  },
+  {
+   "id": "task4",
+   "task": "Complete the National Pokedex (649)",
+   "category": "catchemall",
+   "row": 3,
+   "col": 1,
+   "subtasks": [
+    {
+     "id": "sub1",
+     "task": "Catch All Swarm Pokemon (One a Day)"
+    },
+    {
+     "id": "sub2",
+     "task": "Optional: unlock the National Dex early with PokeGen (see National PokeDex Equipment/Guide.txt)"
+    },
+    {
+     "id": "sub3",
+     "task": "Every event Pokemon is now wild, so nothing needs an event distribution"
+    }
+   ],
+   "markTask": false
+  },
+  {
+   "id": "task12",
+   "task": "Get Both Basculin (no in-game trade anymore: Driftveil trade is now Wailmer for Snover, so link trade with the other version)",
+   "category": "catchemall",
+   "row": 3,
+   "col": 2,
+   "subtasks": [
+    {
+     "id": "sub1",
+     "task": "Blue Stripe (Volt White only)"
+    },
+    {
+     "id": "sub2",
+     "task": "Red Stripe (Blaze Black only)"
+    }
+   ]
+  },
+  {
+   "id": "task13",
+   "task": "Catch Both Frillish",
+   "category": "catchemall",
+   "row": 3,
+   "col": 2,
+   "subtasks": [
+    {
+     "id": "sub1",
+     "task": "Male Frillish (Blue)"
+    },
+    {
+     "id": "sub2",
+     "task": "Female Frillish (Pink)"
+    }
+   ]
+  },
+  {
+   "id": "task14",
+   "task": "See All 4 Seasons of Deerling / Sawsbuck",
+   "category": "catchemall",
+   "row": 3,
+   "col": 2,
+   "splitCol": 2,
+   "subtasks": [
+    {
+     "id": "sub1",
+     "task": "Spring"
+    },
+    {
+     "id": "sub2",
+     "task": "Summer"
+    },
+    {
+     "id": "sub3",
+     "task": "Fall"
+    },
+    {
+     "id": "sub4",
+     "task": "Winter"
+    }
+   ]
+  },
+  {
+   "id": "task2",
+   "task": "Catch Both Tornadus and Thundurus",
+   "category": "legendary",
+   "row": 3,
+   "col": 3,
+   "subtasks": [
+    {
+     "id": "sub1",
+     "task": "Route 10 main route, shaking grass, Lv. 40, 1% (Tornadus in Volt White / Thundurus in Blaze Black)"
+    },
+    {
+     "id": "sub2",
+     "task": "The other one: appears as in the original games (the mod says opposites are 'in their regular places')"
+    },
+    {
+     "id": "sub3",
+     "task": "Landorus: now a static encounter at Abundant Shrine, Lv. 75"
+    }
+   ],
+   "markTask": false
+  },
+  {
+   "id": "task3",
+   "task": "Catch Both Reshiram and Zekrom (no version trade needed)",
+   "category": "legendary",
+   "row": 3,
+   "col": 3,
+   "subtasks": [
+    {
+     "id": "sub1",
+     "task": "N's Castle, Lv. 70 (Reshiram in Blaze Black / Zekrom in Volt White)"
+    },
+    {
+     "id": "sub2",
+     "task": "Giant Chasm inside plains, doubles grass, Lv. 70, 1% (the opposite dragon of your version)"
+    },
+    {
+     "id": "sub3",
+     "task": "Kyurem: Giant Chasm rear cave, Lv. 75"
+    }
+   ]
+  },
+  {
+   "id": "task5",
+   "task": "Catch All Event Legendaries (now wild, no distribution needed)",
+   "category": "legendary",
+   "row": 3,
+   "col": 4,
+   "subtasks": [
+    {
+     "id": "sub1",
+     "task": "Arceus - Challenger's Cave B2F, Lv. 80, 1%"
+    },
+    {
+     "id": "sub2",
+     "task": "Celebi - Lostlorn Forest doubles grass, Lv. 30, 1%"
+    },
+    {
+     "id": "sub3",
+     "task": "Darmanitan (Zen Mode) - Desert Resort, Lv. 35 (special encounter)"
+    },
+    {
+     "id": "sub4",
+     "task": "Deoxys - Giant Chasm outside, doubles grass, Lv. 70, 1%"
+    },
+    {
+     "id": "sub5",
+     "task": "Genesect - Challenger's Cave 1F, Lv. 75, 1%"
+    },
+    {
+     "id": "sub6",
+     "task": "Jirachi - Dreamyard special grass, Lv. 30, 1%"
+    },
+    {
+     "id": "sub7",
+     "task": "Keldeo - Moor of Icirrus autumn puddle, Lv. 56, 1%"
+    },
+    {
+     "id": "sub8",
+     "task": "Manaphy - Route 17 special surf, Lv. 30, 1%"
+    },
+    {
+     "id": "sub9",
+     "task": "Meloetta - Village Bridge doubles grass, Lv. 50, 1%"
+    },
+    {
+     "id": "sub10",
+     "task": "Mew - Lostlorn Forest doubles grass, Lv. 30, 1%"
+    },
+    {
+     "id": "sub11",
+     "task": "Phione - Route 17 special surf, Lv. 30, 1%"
+    },
+    {
+     "id": "sub12",
+     "task": "Shaymin - Village Bridge doubles grass, Lv. 50, 1% (Gracidea is a Nuvema Town item now)"
+    }
+   ],
+   "markTask": false
+  },
+  {
+   "id": "task21",
+   "task": "Catch the Other Wild Legendaries (Gen 1-4 legends, Swords of Justice and friends)",
+   "category": "legendary",
+   "row": 3,
+   "col": 4,
+   "subtasks": [
+    {
+     "id": "sub1",
+     "task": "Articuno - Dragonspiral Tower outside, winter doubles grass, Lv. 50"
+    },
+    {
+     "id": "sub2",
+     "task": "Zapdos - Chargestone Cave B2F, Lv. 50"
+    },
+    {
+     "id": "sub3",
+     "task": "Moltres - Victory Road outside rocky grass, Lv. 50"
+    },
+    {
+     "id": "sub4",
+     "task": "Mewtwo - Challenger's Cave B1F, Lv. 75"
+    },
+    {
+     "id": "sub5",
+     "task": "Raikou - Route 9 special grass, Lv. 50"
+    },
+    {
+     "id": "sub6",
+     "task": "Entei - Route 9 special grass, Lv. 50"
+    },
+    {
+     "id": "sub7",
+     "task": "Suicune - Dragonspiral Tower outside, special surf (spring, summer, autumn), Lv. 50"
+    },
+    {
+     "id": "sub8",
+     "task": "Lugia - Route 13 special surf, Lv. 70"
+    },
+    {
+     "id": "sub9",
+     "task": "Ho-Oh - Abundant Shrine special grass, Lv. 70"
+    },
+    {
+     "id": "sub10",
+     "task": "Regirock - Relic Castle B5F sand, Lv. 50"
+    },
+    {
+     "id": "sub11",
+     "task": "Registeel - Relic Castle B5F sand, Lv. 50"
+    },
+    {
+     "id": "sub12",
+     "task": "Regice - Twist Mountain ice rock room (winter), Lv. 50"
+    },
+    {
+     "id": "sub13",
+     "task": "Regigigas - Relic Castle Volcarona room floor, Lv. 70"
+    },
+    {
+     "id": "sub14",
+     "task": "Latias - Route 10 League Path doubles grass, Lv. 60"
+    },
+    {
+     "id": "sub15",
+     "task": "Latios - Route 10 League Path doubles grass, Lv. 60"
+    },
+    {
+     "id": "sub16",
+     "task": "Kyogre - Undella Bay special surf (summer), Lv. 70"
+    },
+    {
+     "id": "sub17",
+     "task": "Groudon - Route 15 doubles grass, Lv. 70"
+    },
+    {
+     "id": "sub18",
+     "task": "Rayquaza - Marvelous Bridge, Lv. 70"
+    },
+    {
+     "id": "sub19",
+     "task": "Uxie - Mistralton Cave 1F, Lv. 50"
+    },
+    {
+     "id": "sub20",
+     "task": "Mesprit - Mistralton Cave 2F, Lv. 50"
+    },
+    {
+     "id": "sub21",
+     "task": "Azelf - Mistralton Cave 3F, Lv. 50"
+    },
+    {
+     "id": "sub22",
+     "task": "Dialga - Giant Chasm inside cave, Lv. 70"
+    },
+    {
+     "id": "sub23",
+     "task": "Palkia - Giant Chasm inside cave, Lv. 70"
+    },
+    {
+     "id": "sub24",
+     "task": "Heatran - Victory Road trial chamber, Lv. 60"
+    },
+    {
+     "id": "sub25",
+     "task": "Giratina - Giant Chasm inside plains, Lv. 70"
+    },
+    {
+     "id": "sub26",
+     "task": "Cresselia - Celestial Tower roof, Lv. 50"
+    },
+    {
+     "id": "sub27",
+     "task": "Darkrai - Challenger's Cave B1F, Lv. 70"
+    },
+    {
+     "id": "sub28",
+     "task": "Cobalion - Mistralton Cave guidance chamber, Lv. 56"
+    },
+    {
+     "id": "sub29",
+     "task": "Terrakion - Victory Road trial chamber, Lv. 56"
+    },
+    {
+     "id": "sub30",
+     "task": "Virizion - Pinwheel Forest rumination field, Lv. 56"
+    },
+    {
+     "id": "sub31",
+     "task": "Volcarona - Relic Castle Volcarona room, Lv. 75"
+    },
+    {
+     "id": "sub32",
+     "task": "Musharna - Dreamyard basement, Lv. 70"
+    }
+   ],
+   "splitCol": 2,
+   "markTask": false
+  },
+  {
+   "id": "task6",
+   "task": "Achieve Black/ White Rank Trainer Card",
+   "category": "upgrades",
+   "row": 3,
+   "col": 5,
+   "subtasks": [
+    {
+     "id": "sub1",
+     "task": "Defeat the Elite Four"
+    },
+    {
+     "id": "sub2",
+     "task": "Complete the National Dex"
+    },
+    {
+     "id": "sub3",
+     "task": "Collect all the Pokemon Musical Items"
+    },
+    {
+     "id": "sub4",
+     "task": "Obtain all Entralink Powers"
+    },
+    {
+     "id": "sub5",
+     "task": "Get a 49 streak in Single & Double Battle Subway Lines"
+    }
+   ]
+  },
+  {
+   "id": "task7",
+   "task": "Final Rival Battle: Cheren in Victory Road (Post Elite Four, triple battle)",
+   "category": "battle",
+   "row": 3,
+   "col": 13
+  },
+  {
+   "id": "task8",
+   "task": "Final Rival Battle: Bianca (rotation battle, listed in Nuvema Town by the mod docs; the original needed Saturday nights in Prof. Juniper's Lab)",
+   "category": "battle",
+   "row": 3,
+   "col": 13
+  },
+  {
+   "id": "task10",
+   "task": "Battle Champion Cynthia in Undella Town (Spring & Summer)",
+   "category": "battle",
+   "row": 3,
+   "col": 13
+  },
+  {
+   "id": "task11",
+   "task": "Defeat The Riches Family in Undella Town (Takes 6 days)",
+   "category": "battle",
+   "row": 3,
+   "col": 14,
+   "splitCol": 2,
+   "subtasks": [
+    {
+     "id": "sub1",
+     "task": "Defeat Draco"
+    },
+    {
+     "id": "sub2",
+     "task": "Defeat Susan (& Family)"
+    },
+    {
+     "id": "sub3",
+     "task": "Defeat Clairdonna (& Family)"
+    },
+    {
+     "id": "sub4",
+     "task": "Defeat Zillion (& Family)"
+    },
+    {
+     "id": "sub5",
+     "task": "Defeat Trish (& Family)"
+    },
+    {
+     "id": "sub6",
+     "task": "Defeat Miles (& Entire Family)"
+    }
+   ]
+  },
+  {
+   "id": "task16",
+   "task": "Complete All Battle Subway Lines",
+   "category": "battle",
+   "row": 3,
+   "col": 14,
+   "splitCol": 2,
+   "subtasks": [
+    {
+     "id": "sub1",
+     "task": "Single"
+    },
+    {
+     "id": "sub2",
+     "task": "Double"
+    },
+    {
+     "id": "sub3",
+     "task": "Multi"
+    },
+    {
+     "id": "sub4",
+     "task": "Single Super"
+    },
+    {
+     "id": "sub5",
+     "task": "Double Super"
+    },
+    {
+     "id": "sub6",
+     "task": "Multi Super"
+    }
+   ]
+  },
+  {
+   "id": "task17",
+   "task": "Master Rank at Battle Institute Test",
+   "category": "battle",
+   "row": 3,
+   "col": 13
+  },
+  {
+   "id": "task22",
+   "task": "Defeat Trainer N's Final Team (Zoroark, Magmortar, Electivire and friends)",
+   "category": "battle",
+   "row": 3,
+   "col": 13
+  },
+  {
+   "id": "task23",
+   "task": "Defeat the Mod's Postgame Bosses",
+   "category": "battle",
+   "row": 3,
+   "col": 14,
+   "subtasks": [
+    {
+     "id": "sub1",
+     "task": "Rival Cheren - Final (Victory Road)"
+    },
+    {
+     "id": "sub2",
+     "task": "Ghetsis (final team)"
+    },
+    {
+     "id": "sub3",
+     "task": "Champion Alder (Victini / Celebi / Jirachi at Lv. 95)"
+    }
+   ],
+   "tooltip": "See Documentation/Important Trainer Rosters.md for the teams"
+  },
+  {
+   "id": "task9",
+   "task": "Fill White Forest / Black City with 10 Trainers (an Action Replay code in the docs swaps which one you get)",
+   "category": "activities",
+   "row": 3,
+   "col": 18
+  },
+  {
+   "id": "task15",
+   "task": "Collect All Pokemon Musical items",
+   "category": "activities",
+   "row": 3,
+   "col": 18
+  },
+  {
+   "id": "task18",
+   "task": "Find All (6) Team Plasma Sages**",
+   "category": "activities",
+   "row": 3,
+   "col": 17,
+   "subtasks": [
+    {
+     "id": "sub1",
+     "task": "Sage Rood",
+     "tooltip": "Route 18"
+    },
+    {
+     "id": "sub2",
+     "task": "Sage Gorm",
+     "tooltip": "Dreamyard"
+    },
+    {
+     "id": "sub3",
+     "task": "Sage Ryoko",
+     "tooltip": "Relic Castle"
+    },
+    {
+     "id": "sub4",
+     "task": "Sage Zinzolin",
+     "tooltip": "Cold Storage"
+    },
+    {
+     "id": "sub5",
+     "task": "Sage Bronius",
+     "tooltip": "Chargestone Cave"
+    },
+    {
+     "id": "sub6",
+     "task": "Sage Giallo",
+     "tooltip": "Route 14"
+    }
+   ]
+  },
+  {
+   "id": "task19",
+   "task": "Complete 4 Types of Entralink Missions",
+   "category": "activities",
+   "row": 3,
+   "col": 18,
+   "subtasks": [
+    {
+     "id": "sub1",
+     "task": "Support Mission"
+    },
+    {
+     "id": "sub2",
+     "task": "Item Mission"
+    },
+    {
+     "id": "sub3",
+     "task": "Rescue Mission"
+    },
+    {
+     "id": "sub4",
+     "task": "Battle Mission"
+    }
+   ]
+  },
+  {
+   "id": "task24",
+   "task": "Complete All 5 Modded In-Game Trades",
+   "category": "mod",
+   "row": 3,
+   "col": 19,
+   "subtasks": [
+    {
+     "id": "sub1",
+     "task": "Nacrene City: Shroomish for Ponyta (Lv. 20, Lum Berry)"
+    },
+    {
+     "id": "sub2",
+     "task": "Driftveil City: Wailmer for Snover (Lv. 30, Focus Sash)"
+    },
+    {
+     "id": "sub3",
+     "task": "Route 7: Haunter for Torkoal (Lv. 40, White Herb)"
+    },
+    {
+     "id": "sub4",
+     "task": "Route 15: Metagross for Salamence (Lv. 70, holds a Master Ball)"
+    },
+    {
+     "id": "sub5",
+     "task": "Undella Town: Tyranitar for Hydreigon (Lv. 70, holds a Master Ball)"
+    }
+   ]
+  },
+  {
+   "id": "task25",
+   "task": "Collect the Modded Evolution Items and Use Them",
+   "category": "mod",
+   "row": 3,
+   "col": 19,
+   "subtasks": [
+    {
+     "id": "sub1",
+     "task": "Dragon Scale (Seadra > Kingdra)"
+    },
+    {
+     "id": "sub2",
+     "task": "Dubious Disc (Porygon2 > Porygon-Z)"
+    },
+    {
+     "id": "sub3",
+     "task": "Electirizer (Electabuzz > Electivire, Chargestone Cave)"
+    },
+    {
+     "id": "sub4",
+     "task": "Magmarizer (Magmar > Magmortar, Route 7)"
+    },
+    {
+     "id": "sub5",
+     "task": "Prism Scale (Feebas > Milotic)"
+    },
+    {
+     "id": "sub6",
+     "task": "Protector (Rhydon > Rhyperior, Mistralton Cave)"
+    },
+    {
+     "id": "sub7",
+     "task": "Reaper Cloth (Dusclops > Dusknoir, Celestial Tower)"
+    },
+    {
+     "id": "sub8",
+     "task": "Up-Grade (Porygon > Porygon2, Route 5)"
+    },
+    {
+     "id": "sub9",
+     "task": "Oval Stone (Happiny > Chansey, Route 2)"
+    }
+   ]
+  },
+  {
+   "id": "task26",
+   "task": "Evolve Everything Whose Method Changed",
+   "category": "mod",
+   "row": 3,
+   "col": 20,
+   "subtasks": [
+    {
+     "id": "sub1",
+     "task": "Kadabra > Alakazam: Lv. 36"
+    },
+    {
+     "id": "sub2",
+     "task": "Machoke > Machamp: Lv. 39"
+    },
+    {
+     "id": "sub3",
+     "task": "Graveler > Golem: Lv. 36"
+    },
+    {
+     "id": "sub4",
+     "task": "Haunter > Gengar: Lv. 36"
+    },
+    {
+     "id": "sub5",
+     "task": "Boldore > Gigalith: Lv. 36"
+    },
+    {
+     "id": "sub6",
+     "task": "Gurdurr > Conkeldurr: Lv. 36"
+    },
+    {
+     "id": "sub7",
+     "task": "Poliwhirl > Politoed: level up at night with King's Rock"
+    },
+    {
+     "id": "sub8",
+     "task": "Slowpoke > Slowbro: Lv. 37 or level up with a Shellder in the party"
+    },
+    {
+     "id": "sub9",
+     "task": "Slowpoke > Slowking: level up by day with King's Rock"
+    },
+    {
+     "id": "sub10",
+     "task": "Onix > Steelix: level up at night with Metal Coat"
+    },
+    {
+     "id": "sub11",
+     "task": "Scyther > Scizor: level up by day with Metal Coat"
+    },
+    {
+     "id": "sub12",
+     "task": "Clamperl > Huntail: level up at night with DeepSeaTooth"
+    },
+    {
+     "id": "sub13",
+     "task": "Clamperl > Gorebyss: level up at night with DeepSeaScale"
+    },
+    {
+     "id": "sub14",
+     "task": "Karrablast > Escavalier: level up with Shelmet in the party"
+    },
+    {
+     "id": "sub15",
+     "task": "Shelmet > Accelgor: level up with Karrablast in the party"
+    }
+   ]
+  },
+  {
+   "id": "task27",
+   "task": "Collect the Fossils (all now lie on the ground)",
+   "category": "mod",
+   "row": 3,
+   "col": 19,
+   "subtasks": [
+    {
+     "id": "sub1",
+     "task": "Route 4: Cover, Plume, Root, Skull Fossil"
+    },
+    {
+     "id": "sub2",
+     "task": "Desert Resort: Helix, Claw, Dome, Armor Fossil"
+    },
+    {
+     "id": "sub3",
+     "task": "Relic Castle: Old Amber"
+    }
+   ]
+  },
+  {
+   "id": "task28",
+   "task": "Collect the Master Balls and Big Rewards",
+   "category": "mod",
+   "row": 3,
+   "col": 20,
+   "subtasks": [
+    {
+     "id": "sub1",
+     "task": "Challenger's Cave: 5 Master Balls (Oval Stone, TM71, Nugget, Timer Ball, Protein spots)"
+    },
+    {
+     "id": "sub2",
+     "task": "Challenger's Cave: PP Max (was PP Up)"
+    },
+    {
+     "id": "sub3",
+     "task": "Giant Chasm: 50 Rare Candy"
+    },
+    {
+     "id": "sub4",
+     "task": "Giant Chasm: God Stone"
+    },
+    {
+     "id": "sub5",
+     "task": "Abundant Shrine: Soul Dew"
+    },
+    {
+     "id": "sub6",
+     "task": "Nuvema Town: Gracidea"
+    },
+    {
+     "id": "sub7",
+     "task": "Nimbasa City: HM02 Fly (Cherish Ball x20 too)"
+    }
+   ]
+  },
+  {
+   "id": "task29",
+   "task": "Stock Up on Stone Stacks (x6 each)",
+   "category": "mod",
+   "row": 3,
+   "col": 19,
+   "subtasks": [
+    {
+     "id": "sub1",
+     "task": "Fire Stone x6 (Castelia City, Desert Resort)"
+    },
+    {
+     "id": "sub2",
+     "task": "Water Stone x6 (Castelia City, Driftveil City)"
+    },
+    {
+     "id": "sub3",
+     "task": "Leaf Stone x6 (Castelia City, Route 6)"
+    },
+    {
+     "id": "sub4",
+     "task": "Moon Stone x6 (Pinwheel Forest)"
+    },
+    {
+     "id": "sub5",
+     "task": "Sun Stone x6 (Nacrene City)"
+    },
+    {
+     "id": "sub6",
+     "task": "Shiny Stone x6 (Nimbasa City)"
+    },
+    {
+     "id": "sub7",
+     "task": "Dusk Stone x6 (Route 6)"
+    },
+    {
+     "id": "sub8",
+     "task": "Dawn Stone x6 (Cold Storage outside)"
+    },
+    {
+     "id": "sub9",
+     "task": "ThunderStone x6 (Nimbasa City)"
+    }
+   ],
+   "splitCol": 1
+  },
+  {
+   "id": "task30",
+   "task": "Hold-Item Pickups from the New Item List",
+   "category": "mod",
+   "row": 3,
+   "col": 20,
+   "subtasks": [
+    {
+     "id": "sub1",
+     "task": "Choice Specs (Relic Castle)"
+    },
+    {
+     "id": "sub2",
+     "task": "Choice Scarf (Cold Storage inside)"
+    },
+    {
+     "id": "sub3",
+     "task": "Choice Band (Route 14)"
+    },
+    {
+     "id": "sub4",
+     "task": "Life Orb (Chargestone Cave)"
+    },
+    {
+     "id": "sub5",
+     "task": "Lucky Egg x6 (Chargestone Cave)"
+    },
+    {
+     "id": "sub6",
+     "task": "Exp Share x6 (Castelia City)"
+    },
+    {
+     "id": "sub7",
+     "task": "Enigma Berry (Abundant Shrine)"
+    },
+    {
+     "id": "sub8",
+     "task": "Light Ball (Route 12)"
+    },
+    {
+     "id": "sub9",
+     "task": "Rare Bone (Relic Castle)"
+    }
+   ]
+  },
+  {
+   "id": "task20",
+   "task": "Collect All 95 Technical Machines (TMs). Locations are shuffled by the mod; see Documentation/Item & Trade Changes.md",
+   "category": "tms",
+   "row": 8,
+   "col": 8,
+   "splitCol": 4,
+   "sort": "alpha",
+   "subtasks": [
+    {
+     "id": "sub1",
+     "task": "Hone Claws"
+    },
+    {
+     "id": "sub2",
+     "task": "Dragon Claws"
+    },
+    {
+     "id": "sub3",
+     "task": "Psyshock"
+    },
+    {
+     "id": "sub4",
+     "task": "Calm Mind"
+    },
+    {
+     "id": "sub5",
+     "task": "Roar"
+    },
+    {
+     "id": "sub6",
+     "task": "Toxic"
+    },
+    {
+     "id": "sub7",
+     "task": "Hail"
+    },
+    {
+     "id": "sub8",
+     "task": "Bulk up"
+    },
+    {
+     "id": "sub9",
+     "task": "Venoshock"
+    },
+    {
+     "id": "sub10",
+     "task": "Hidden Power"
+    },
+    {
+     "id": "sub11",
+     "task": "Sunny Day"
+    },
+    {
+     "id": "sub12",
+     "task": "Taunt"
+    },
+    {
+     "id": "sub13",
+     "task": "Ice Beam"
+    },
+    {
+     "id": "sub14",
+     "task": "Blizzard"
+    },
+    {
+     "id": "sub15",
+     "task": "Hyper Beam"
+    },
+    {
+     "id": "sub16",
+     "task": "Light Screen"
+    },
+    {
+     "id": "sub17",
+     "task": "Protect"
+    },
+    {
+     "id": "sub18",
+     "task": "Rain Dance"
+    },
+    {
+     "id": "sub19",
+     "task": "Telekenisis"
+    },
+    {
+     "id": "sub20",
+     "task": "Safeguard"
+    },
+    {
+     "id": "sub21",
+     "task": "Frustration"
+    },
+    {
+     "id": "sub22",
+     "task": "Solar Beam"
+    },
+    {
+     "id": "sub23",
+     "task": "Smack Down"
+    },
+    {
+     "id": "sub24",
+     "task": "Thunderbolt"
+    },
+    {
+     "id": "sub25",
+     "task": "Thunder"
+    },
+    {
+     "id": "sub26",
+     "task": "Earthquake"
+    },
+    {
+     "id": "sub27",
+     "task": "Return"
+    },
+    {
+     "id": "sub28",
+     "task": "Dig"
+    },
+    {
+     "id": "sub29",
+     "task": "Psychic"
+    },
+    {
+     "id": "sub30",
+     "task": "Shadow Ball"
+    },
+    {
+     "id": "sub31",
+     "task": "Brick Break"
+    },
+    {
+     "id": "sub32",
+     "task": "Double Team"
+    },
+    {
+     "id": "sub33",
+     "task": "Reflect"
+    },
+    {
+     "id": "sub36",
+     "task": "Sludge Bomb"
+    },
+    {
+     "id": "sub37",
+     "task": "Sandstorm"
+    },
+    {
+     "id": "sub38",
+     "task": "Fire Blast"
+    },
+    {
+     "id": "sub39",
+     "task": "Rock Tomb"
+    },
+    {
+     "id": "sub40",
+     "task": "Aerial Ace"
+    },
+    {
+     "id": "sub41",
+     "task": "Torment"
+    },
+    {
+     "id": "sub42",
+     "task": "Facade"
+    },
+    {
+     "id": "sub43",
+     "task": "Flame Charge"
+    },
+    {
+     "id": "sub44",
+     "task": "Rest"
+    },
+    {
+     "id": "sub45",
+     "task": "Attract"
+    },
+    {
+     "id": "sub46",
+     "task": "Thief"
+    },
+    {
+     "id": "sub47",
+     "task": "Low Sweep"
+    },
+    {
+     "id": "sub48",
+     "task": "Round"
+    },
+    {
+     "id": "sub49",
+     "task": "Echoed Voice"
+    },
+    {
+     "id": "sub50",
+     "task": "Overheat"
+    },
+    {
+     "id": "sub51",
+     "task": "Ally Switch"
+    },
+    {
+     "id": "sub52",
+     "task": "Focus Blast"
+    },
+    {
+     "id": "sub53",
+     "task": "Energy Ball"
+    },
+    {
+     "id": "sub54",
+     "task": "False Swipe"
+    },
+    {
+     "id": "sub55",
+     "task": "Scald"
+    },
+    {
+     "id": "sub56",
+     "task": "Fling"
+    },
+    {
+     "id": "sub57",
+     "task": "Charge Beam"
+    },
+    {
+     "id": "sub58",
+     "task": "Sky Drop"
+    },
+    {
+     "id": "sub59",
+     "task": "Incinerate"
+    },
+    {
+     "id": "sub60",
+     "task": "Quash"
+    },
+    {
+     "id": "sub61",
+     "task": "Will-o-wisp"
+    },
+    {
+     "id": "sub62",
+     "task": "Acrobatics"
+    },
+    {
+     "id": "sub63",
+     "task": "Embargo"
+    },
+    {
+     "id": "sub64",
+     "task": "Explosion"
+    },
+    {
+     "id": "sub65",
+     "task": "Shadow Claw"
+    },
+    {
+     "id": "sub66",
+     "task": "Payback"
+    },
+    {
+     "id": "sub67",
+     "task": "Retaliate"
+    },
+    {
+     "id": "sub68",
+     "task": "Giga Impact"
+    },
+    {
+     "id": "sub71",
+     "task": "Stone Edge"
+    },
+    {
+     "id": "sub72",
+     "task": "Volt Switch"
+    },
+    {
+     "id": "sub73",
+     "task": "Thunder Wave"
+    },
+    {
+     "id": "sub74",
+     "task": "Gyro Ball"
+    },
+    {
+     "id": "sub75",
+     "task": "Swords Dance"
+    },
+    {
+     "id": "sub76",
+     "task": "Struggle Bug"
+    },
+    {
+     "id": "sub77",
+     "task": "Psych up"
+    },
+    {
+     "id": "sub78",
+     "task": "Bulldoze"
+    },
+    {
+     "id": "sub79",
+     "task": "Frost Breath"
+    },
+    {
+     "id": "sub80",
+     "task": "Rock Slide"
+    },
+    {
+     "id": "sub81",
+     "task": "X-Scissor"
+    },
+    {
+     "id": "sub82",
+     "task": "Dragon Tail"
+    },
+    {
+     "id": "sub83",
+     "task": "Work Up"
+    },
+    {
+     "id": "sub84",
+     "task": "Poison Jab"
+    },
+    {
+     "id": "sub85",
+     "task": "Dream Eater"
+    },
+    {
+     "id": "sub86",
+     "task": "Grass Knot"
+    },
+    {
+     "id": "sub87",
+     "task": "Swagger"
+    },
+    {
+     "id": "sub88",
+     "task": "Pluck"
+    },
+    {
+     "id": "sub89",
+     "task": "U-Turn"
+    },
+    {
+     "id": "sub90",
+     "task": "Substitute"
+    },
+    {
+     "id": "sub91",
+     "task": "Flash Cannon"
+    },
+    {
+     "id": "sub92",
+     "task": "Trick Room"
+    },
+    {
+     "id": "sub93",
+     "task": "Wild Charge"
+    },
+    {
+     "id": "sub94",
+     "task": "Rock Smash"
+    },
+    {
+     "id": "sub95",
+     "task": "Snarl"
+    },
+    {
+     "id": "sub96",
+     "task": "Sludge Wave"
+    },
+    {
+     "id": "sub97",
+     "task": "Flamethrower"
+    },
+    {
+     "id": "sub98",
+     "task": "Rock Polish"
+    },
+    {
+     "id": "sub99",
+     "task": "Flash"
+    }
+   ]
+  }
+ ]
+}

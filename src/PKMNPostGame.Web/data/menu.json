@@ -32,6 +32,7 @@
 		"menuitems":[
 			{"itemname":"Black & White Post Game", "link":"bw_checklist.html"},
 			{"itemname":"Black 2 & White 2 Post Game", "link":"b2w2_checklist.html"},
+			{"itemname":"Blaze Black & Volt White Post Game", "link":"bbvw_checklist.html"},
 			{"itemname":"Separator"},
 			{"itemname":"X & Y Post Game", "link":"xy_checklist.html"},
 			{"itemname":"ORAS Post Game", "link":"oras_checklist.html"}
